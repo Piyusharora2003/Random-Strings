@@ -13,3 +13,4 @@ One Markdown file per lesson. Each opens with a quick takeaway, then walks throu
 ## Consistency
 
 6. [Isolation levels](./06-isolation-levels.md)
+7. [Quorums](./07-quorums.md)
