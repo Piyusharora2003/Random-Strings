@@ -1,0 +1,11 @@
+# SDesign25: System design with Java and Spring Boot
+
+One Markdown file per lesson. Each opens with a quick takeaway, then walks through the design, trade-offs, failure cases, and interview exercises.
+
+## Data and Storage
+
+1. [B-trees vs LSM trees](./01-b-trees-vs-lsm-trees.md)
+2. [Replication](./02-replication.md)
+3. [Replication lag](./03-replication-lag.md)
+4. [Shard keys](./04-shard-keys.md)
+5. [Consistent hashing](./05-consistent-hashing.md)
