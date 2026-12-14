@@ -9,3 +9,7 @@ One Markdown file per lesson. Each opens with a quick takeaway, then walks throu
 3. [Replication lag](./03-replication-lag.md)
 4. [Shard keys](./04-shard-keys.md)
 5. [Consistent hashing](./05-consistent-hashing.md)
+
+## Consistency
+
+6. [Isolation levels](./06-isolation-levels.md)
