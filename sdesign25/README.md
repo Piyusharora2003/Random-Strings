@@ -15,3 +15,4 @@ One Markdown file per lesson. Each opens with a quick takeaway, then walks throu
 6. [Isolation levels](./06-isolation-levels.md)
 7. [Quorums](./07-quorums.md)
 8. [Consensus (Raft)](./08-consensus-raft.md)
+9. [Clock skew](./09-clock-skew.md)
