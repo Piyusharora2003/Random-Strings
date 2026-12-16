@@ -21,3 +21,4 @@ One Markdown file per lesson. Each opens with a quick takeaway, then walks throu
 ## Failure Handling
 
 11. [Retries](./11-retries.md)
+12. [Idempotency keys](./12-idempotency-keys.md)
