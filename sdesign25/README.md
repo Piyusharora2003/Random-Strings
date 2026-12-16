@@ -17,3 +17,7 @@ One Markdown file per lesson. Each opens with a quick takeaway, then walks throu
 8. [Consensus (Raft)](./08-consensus-raft.md)
 9. [Clock skew](./09-clock-skew.md)
 10. [Sagas vs 2PC](./10-sagas-vs-2pc.md)
+
+## Failure Handling
+
+11. [Retries](./11-retries.md)
