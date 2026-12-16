@@ -22,3 +22,4 @@ One Markdown file per lesson. Each opens with a quick takeaway, then walks throu
 
 11. [Retries](./11-retries.md)
 12. [Idempotency keys](./12-idempotency-keys.md)
+13. [Circuit breakers and bulkheads](./13-circuit-breakers-and-bulkheads.md)
