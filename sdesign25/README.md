@@ -25,3 +25,7 @@ One Markdown file per lesson. Each opens with a quick takeaway, then walks throu
 13. [Circuit breakers and bulkheads](./13-circuit-breakers-and-bulkheads.md)
 14. [Load shedding](./14-load-shedding.md)
 15. [Fencing tokens](./15-fencing-tokens.md)
+
+## Messaging
+
+16. [At-least-once delivery and deduplication](./16-at-least-once-delivery-and-deduplication.md)
