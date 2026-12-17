@@ -24,3 +24,4 @@ One Markdown file per lesson. Each opens with a quick takeaway, then walks throu
 12. [Idempotency keys](./12-idempotency-keys.md)
 13. [Circuit breakers and bulkheads](./13-circuit-breakers-and-bulkheads.md)
 14. [Load shedding](./14-load-shedding.md)
+15. [Fencing tokens](./15-fencing-tokens.md)
