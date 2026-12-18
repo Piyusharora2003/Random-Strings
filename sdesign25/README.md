@@ -29,3 +29,4 @@ One Markdown file per lesson. Each opens with a quick takeaway, then walks throu
 ## Messaging
 
 16. [At-least-once delivery and deduplication](./16-at-least-once-delivery-and-deduplication.md)
+17. [Ordering](./17-ordering.md)
