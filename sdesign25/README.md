@@ -37,3 +37,4 @@ One Markdown file per lesson. Each opens with a quick takeaway, then walks throu
 ## Scale
 
 21. [Cache stampedes](./21-cache-stampedes.md)
+22. [Rate limiting](./22-rate-limiting.md)
