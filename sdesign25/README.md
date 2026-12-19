@@ -33,3 +33,7 @@ One Markdown file per lesson. Each opens with a quick takeaway, then walks throu
 18. [Consumer lag and backpressure](./18-consumer-lag-and-backpressure.md)
 19. [The outbox pattern](./19-the-outbox-pattern.md)
 20. [Dead letter queues](./20-dead-letter-queues.md)
+
+## Scale
+
+21. [Cache stampedes](./21-cache-stampedes.md)
