@@ -40,3 +40,4 @@ One Markdown file per lesson. Each opens with a quick takeaway, then walks throu
 22. [Rate limiting](./22-rate-limiting.md)
 23. [Tail latency](./23-tail-latency.md)
 24. [Back-of-the-envelope math](./24-back-of-the-envelope-math.md)
+25. [SLOs](./25-slos.md)
