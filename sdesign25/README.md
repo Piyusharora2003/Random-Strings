@@ -39,3 +39,4 @@ One Markdown file per lesson. Each opens with a quick takeaway, then walks throu
 21. [Cache stampedes](./21-cache-stampedes.md)
 22. [Rate limiting](./22-rate-limiting.md)
 23. [Tail latency](./23-tail-latency.md)
+24. [Back-of-the-envelope math](./24-back-of-the-envelope-math.md)
